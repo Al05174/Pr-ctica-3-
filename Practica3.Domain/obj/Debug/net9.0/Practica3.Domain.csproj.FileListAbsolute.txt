@@ -1,0 +1,11 @@
+/Users/albert/Downloads/Practica3Asignacion/Practica3.Domain/bin/Debug/net9.0/Practica3.Domain.deps.json
+/Users/albert/Downloads/Practica3Asignacion/Practica3.Domain/bin/Debug/net9.0/Practica3.Domain.dll
+/Users/albert/Downloads/Practica3Asignacion/Practica3.Domain/bin/Debug/net9.0/Practica3.Domain.pdb
+/Users/albert/Downloads/Practica3Asignacion/Practica3.Domain/obj/Debug/net9.0/Practica3.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/albert/Downloads/Practica3Asignacion/Practica3.Domain/obj/Debug/net9.0/Practica3.Domain.AssemblyInfoInputs.cache
+/Users/albert/Downloads/Practica3Asignacion/Practica3.Domain/obj/Debug/net9.0/Practica3.Domain.AssemblyInfo.cs
+/Users/albert/Downloads/Practica3Asignacion/Practica3.Domain/obj/Debug/net9.0/Practica3.Domain.csproj.CoreCompileInputs.cache
+/Users/albert/Downloads/Practica3Asignacion/Practica3.Domain/obj/Debug/net9.0/Practica3.Domain.dll
+/Users/albert/Downloads/Practica3Asignacion/Practica3.Domain/obj/Debug/net9.0/refint/Practica3.Domain.dll
+/Users/albert/Downloads/Practica3Asignacion/Practica3.Domain/obj/Debug/net9.0/Practica3.Domain.pdb
+/Users/albert/Downloads/Practica3Asignacion/Practica3.Domain/obj/Debug/net9.0/ref/Practica3.Domain.dll
